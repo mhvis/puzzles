@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/advent-of-code-2025/advent-of-code-2025.iml" filepath="$PROJECT_DIR$/advent-of-code-2025/advent-of-code-2025.iml" />
+      <module fileurl="file://$PROJECT_DIR$/nwerc2026/nwerc2026.iml" filepath="$PROJECT_DIR$/nwerc2026/nwerc2026.iml" />
+      <module fileurl="file://$PROJECT_DIR$/puzzles.iml" filepath="$PROJECT_DIR$/puzzles.iml" />
+    </modules>
+  </component>
+</project>
