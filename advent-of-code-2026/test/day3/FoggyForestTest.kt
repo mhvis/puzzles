@@ -12,7 +12,7 @@ class FoggyForestTest {
         .....
         .....
         #...#
-    """.trimIndent()
+        """.trimIndent()
     )
 
     val small2 = FoggyForest.createFromString(
@@ -22,7 +22,29 @@ class FoggyForestTest {
         #####
         #####
         #####
-    """.trimIndent()
+        """.trimIndent()
+    )
+
+    val small3 = FoggyForest.createFromString(
+        """
+        .#...
+        ....#
+        .....
+        #....
+        ...#.
+        """.trimIndent()
+    )
+
+    val small4 = FoggyForest.createFromString(
+        """
+        #######
+        #######
+        #######
+        #######
+        #######
+        #######
+        #######
+        """.trimIndent()
     )
 
     @Test
@@ -42,5 +64,11 @@ class FoggyForestTest {
     fun countSquares() {
         assertEquals(1, small1.countSquares())
         assertEquals(30, small2.countSquares())
+    }
+
+    @Test
+    fun countSquaresWithRotations() {
+        assertEquals(1, small3.countSquaresWithRotations())
+        assertEquals(196, small4.countSquaresWithRotations())
     }
 }

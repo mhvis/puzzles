@@ -33,24 +33,49 @@ class FoggyForest(val forest: List<String>) {
     /**
      * Returns true when the corners of the given square are all trees.
      *
+     * Rotated squares are supported by supplying the offset from the top-left
+     * coordinate.
+     *
      * @param x top-left x-coordinate
      * @param y top-left y-coordinate
      * @param size width/height of the square
+     * @param offset in case the square is rotated, the distance between the top-left coordinate and where the tree is
      */
-    fun isSquare(x: Int, y: Int, size: Int): Boolean {
+    fun isSquare(x: Int, y: Int, size: Int, offset: Int = 0): Boolean {
         if (size < 2) {
             throw IllegalArgumentException("Invalid size")
         }
+        if (offset + 1 >= size) {
+            // If the offset+1 is equal to the size, the square is rotated 90 degrees
+            throw IllegalArgumentException("Invalid offset")
+        }
 
-        return isTree(x, y) && isTree(x + size - 1, y) && isTree(x, y + size - 1) && isTree(x + size - 1, y + size - 1)
+        val edge = size - 1  // To get to the next corner we need to travel a size-1 distance
+
+        return isTree(x + offset, y)
+                && isTree(x + edge, y + offset)
+                && isTree(x, y + edge - offset)
+                && isTree(x + edge - offset, y + edge)
     }
 
     fun countSquares(): Int {
         var count = 0
-        for (x in 0..<(gridWidth - 1)) {
-            for (y in 0..<(gridHeight - 1)) {
-                for (size in 2..min(gridWidth - x, gridHeight - y)) {
-                    if (isSquare(x, y, size)) {
+        for ((x, y) in coordinateIterator()) {
+            for (size in 2..min(gridWidth - x, gridHeight - y)) {
+                if (isSquare(x, y, size)) {
+                    count++
+                }
+            }
+        }
+        return count
+    }
+
+    fun countSquaresWithRotations(): Int {
+        var count = 0
+        for ((x, y) in coordinateIterator()) {
+            for (size in 2..min(gridWidth - x, gridHeight - y)) {
+                for (offset in 0..size - 2) {
+                    if (isSquare(x, y, size, offset)) {
                         count++
                     }
                 }
@@ -58,8 +83,20 @@ class FoggyForest(val forest: List<String>) {
         }
         return count
     }
+
+    fun coordinateIterator(): Iterator<Pair<Int, Int>> {
+        return iterator {
+            for (x in 0..<(gridWidth - 1)) {
+                for (y in 0..<(gridHeight - 1)) {
+                    yield(Pair(x, y))
+                }
+            }
+        }
+    }
 }
 
 fun main() {
-    println(FoggyForest.createFromStdin().countSquares())
+    val forest = FoggyForest.createFromStdin()
+    println("Without rotations: ${forest.countSquares()}")
+    println("With rotations: ${forest.countSquaresWithRotations()}")
 }
