@@ -4,7 +4,9 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/advent-of-code-2025/advent-of-code-2025.iml" filepath="$PROJECT_DIR$/advent-of-code-2025/advent-of-code-2025.iml" />
       <module fileurl="file://$PROJECT_DIR$/advent-of-code-2026/advent-of-code-2026.iml" filepath="$PROJECT_DIR$/advent-of-code-2026/advent-of-code-2026.iml" />
+      <module fileurl="file://$PROJECT_DIR$/leetcode/leetcode.iml" filepath="$PROJECT_DIR$/leetcode/leetcode.iml" />
       <module fileurl="file://$PROJECT_DIR$/nwerc2026/nwerc2026.iml" filepath="$PROJECT_DIR$/nwerc2026/nwerc2026.iml" />
+      <module fileurl="file://$PROJECT_DIR$/project-euler/project-euler.iml" filepath="$PROJECT_DIR$/project-euler/project-euler.iml" />
       <module fileurl="file://$PROJECT_DIR$/puzzles.iml" filepath="$PROJECT_DIR$/puzzles.iml" />
     </modules>
   </component>
