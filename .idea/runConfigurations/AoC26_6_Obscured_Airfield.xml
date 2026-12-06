@@ -1,0 +1,12 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="AoC26 6 Obscured Airfield" type="JetRunConfigurationType">
+    <option name="MAIN_CLASS_NAME" value="nl.maartenvisscher.aoc2026.day6.ObscuredAirfieldKt" />
+    <module name="advent-of-code-2026" />
+    <option name="REDIRECT_INPUT" value="true" />
+    <option name="INPUT_FILE" value="$FilePrompt$" />
+    <shortenClasspath name="NONE" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
