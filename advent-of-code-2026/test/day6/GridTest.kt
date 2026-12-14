@@ -18,7 +18,15 @@ class GridTest {
     )
 
     @Test
-    fun getLightWithMostConnections() {
-        assertEquals(6, grid.getLightWithMostConnections().id)
+    fun findMiddle() {
+        assertEquals(6, grid.findMiddle().id)
+    }
+
+    @Test
+    fun partTwoExample() {
+        grid.setOrientation(1, Pair(11, 20), 2, Pair(10, 22), 3, Pair(12, 20))
+        val light7 = grid.getLightById(7)
+        assertEquals(12, light7.x)
+        assertEquals(22, light7.y)
     }
 }
