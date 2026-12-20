@@ -1,7 +1,5 @@
-package day2
+package nl.maartenvisscher.aoc2026.day2
 
-import nl.maartenvisscher.aoc2026.day2.Day2
-import nl.maartenvisscher.aoc2026.day2.distance
 import org.junit.jupiter.api.Assertions.*
 import org.junit.jupiter.api.Test
 

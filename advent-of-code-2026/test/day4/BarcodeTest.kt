@@ -1,6 +1,5 @@
-package day4
+package nl.maartenvisscher.aoc2026.day4
 
-import nl.maartenvisscher.aoc2026.day4.Barcode
 import org.junit.jupiter.api.Assertions.*
 import org.junit.jupiter.api.Test
 

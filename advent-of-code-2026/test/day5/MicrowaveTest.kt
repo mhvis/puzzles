@@ -1,8 +1,5 @@
-package day5
+package nl.maartenvisscher.aoc2026.day5
 
-import nl.maartenvisscher.aoc2026.day5.BackspaceButton
-import nl.maartenvisscher.aoc2026.day5.Microwave
-import nl.maartenvisscher.aoc2026.day5.OctalButton
 import org.junit.jupiter.api.Assertions.*
 import org.junit.jupiter.api.Test
 

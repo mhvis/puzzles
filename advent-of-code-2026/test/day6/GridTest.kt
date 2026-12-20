@@ -1,6 +1,5 @@
-package day6
+package nl.maartenvisscher.aoc2026.day6
 
-import nl.maartenvisscher.aoc2026.day6.Grid
 import org.junit.jupiter.api.Assertions.*
 import org.junit.jupiter.api.Test
 

@@ -1,6 +1,5 @@
-package day3
+package nl.maartenvisscher.aoc2026.day3
 
-import nl.maartenvisscher.aoc2026.day3.FoggyForest
 import org.junit.jupiter.api.Assertions.*
 import org.junit.jupiter.api.Test
 
