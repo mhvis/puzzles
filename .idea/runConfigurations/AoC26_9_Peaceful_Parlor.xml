@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="AoC26 9 Peaceful Parlor" type="JetRunConfigurationType">
+    <option name="MAIN_CLASS_NAME" value="nl.maartenvisscher.aoc2026.day9.PeacefulParlorKt" />
+    <module name="advent-of-code-2026" />
+    <option name="REDIRECT_INPUT" value="true" />
+    <option name="INPUT_FILE" value="$FilePrompt$" />
+    <shortenClasspath name="NONE" />
+    <option name="VM_PARAMETERS" value="-Xss32m -Xmx4g" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
